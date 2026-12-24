@@ -1,0 +1,11 @@
+:HL["/avian-meneger-demo/_next/static/chunks/35l2vhz00ow9w.css","style"]
+:HL["/avian-meneger-demo/_next/static/chunks/2ejy20_nw_1nh.css","style"]
+:HL["/avian-meneger-demo/_next/static/media/07935285219a259d-s.p.1qq4vpdcun5oj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/avian-meneger-demo/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/avian-meneger-demo/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/avian-meneger-demo/_next/static/media/6e342921ee4dcd9d-s.p.2tuy5pz7dlieh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":"trace","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"quality","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
+0:{"b":"McrZxBp7OIZYnDSN3oDr-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

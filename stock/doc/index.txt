@@ -1,0 +1,61 @@
+1:"$Sreact.fragment"
+2:"/avian-meneger-demo/_next/static/chunks/0j01scibjn6k6.js"
+3:"/avian-meneger-demo/_next/static/chunks/1saguvilkl9ar.js"
+4:"/avian-meneger-demo/_next/static/chunks/376-r9wy6kuxs.js"
+5:"/avian-meneger-demo/_next/static/chunks/3l9p15hw2-o1w.js"
+6:"/avian-meneger-demo/_next/static/chunks/36y6l2_xmg5-4.js"
+7:"/avian-meneger-demo/_next/static/chunks/1_erheze-5f93.js"
+8:"/avian-meneger-demo/_next/static/chunks/0mwyfv67q9sd1.js"
+9:"/avian-meneger-demo/_next/static/chunks/43gj6vrlcw38b.js"
+a:I[544636,["$2","$3","$4","$5","$6","$7","$8","$9"],"Providers"]
+b:I[339756,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+c:I[837457,["$2","$3","$4","$5","$6","$7","$8","$9"],"default"]
+d:"/avian-meneger-demo/_next/static/chunks/168n_bbnismnx.js"
+e:I[522016,["$2","$3","$4","$5","$6","$7","$8","$9","$d"],""]
+10:"/avian-meneger-demo/_next/static/chunks/0lk7u1mzy5325.js"
+11:"/avian-meneger-demo/_next/static/chunks/1_0qqkh4iv8f9.js"
+12:"/avian-meneger-demo/_next/static/chunks/186_usmlhzbiy.js"
+13:"/avian-meneger-demo/_next/static/chunks/0g6qno09y-fzw.js"
+14:"/avian-meneger-demo/_next/static/chunks/249zm15-_3k75.js"
+15:"/avian-meneger-demo/_next/static/chunks/14fjefj4p4kj7.js"
+16:"/avian-meneger-demo/_next/static/chunks/2ddcyedqd3lcn.js"
+17:"/avian-meneger-demo/_next/static/chunks/2korzj10gfs_s.js"
+18:"/avian-meneger-demo/_next/static/chunks/23jnq9q32em9v.js"
+19:"/avian-meneger-demo/_next/static/chunks/2co823ofcxttt.js"
+1a:"/avian-meneger-demo/_next/static/chunks/2le866bry6g90.js"
+1b:I[799258,["$2","$3","$4","$5","$6","$7","$8","$9","$10","$11","$12","$13","$14","$15","$16","$17","$18","$19","$1a"],"AppShell"]
+28:"ViewportBoundary"
+29:I[897367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$28"]
+2b:"MetadataBoundary"
+2c:I[897367,["$2","$3","$4","$5","$6","$7","$8","$9"],"$2b"]
+2d:"$Sreact.suspense"
+2f:I[168027,["$2","$3","$4","$5","$6","$7","$8","$9"],"default",1]
+:HL["/avian-meneger-demo/_next/static/chunks/35l2vhz00ow9w.css","style"]
+:HL["/avian-meneger-demo/_next/static/chunks/2ejy20_nw_1nh.css","style"]
+:HL["/avian-meneger-demo/_next/static/media/07935285219a259d-s.p.1qq4vpdcun5oj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/avian-meneger-demo/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/avian-meneger-demo/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/avian-meneger-demo/_next/static/media/6e342921ee4dcd9d-s.p.2tuy5pz7dlieh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+23:X
+26:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L27","p":false,"v":null}}]]
+24:[["children",{"s":"doc","h":512,"d":{"r":"$L25","p":false,"v":"$23"},"c":"$Q26"}]]
+21:[["children",{"s":"stock","h":512,"d":{"r":"$L22","p":false,"v":"$23"},"c":"$Q24"}]]
+f:[["children",{"s":"(app)","h":512,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/avian-meneger-demo/_next/static/chunks/0lk7u1mzy5325.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/avian-meneger-demo/_next/static/chunks/1_0qqkh4iv8f9.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/avian-meneger-demo/_next/static/chunks/186_usmlhzbiy.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/avian-meneger-demo/_next/static/chunks/0g6qno09y-fzw.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/avian-meneger-demo/_next/static/chunks/249zm15-_3k75.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/avian-meneger-demo/_next/static/chunks/14fjefj4p4kj7.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/avian-meneger-demo/_next/static/chunks/2ddcyedqd3lcn.js","async":true,"nonce":"$undefined"}],["$","script","script-7",{"src":"/avian-meneger-demo/_next/static/chunks/2korzj10gfs_s.js","async":true,"nonce":"$undefined"}],["$","script","script-8",{"src":"/avian-meneger-demo/_next/static/chunks/23jnq9q32em9v.js","async":true,"nonce":"$undefined"}],["$","script","script-9",{"src":"/avian-meneger-demo/_next/static/chunks/2co823ofcxttt.js","async":true,"nonce":"$undefined"}],["$","script","script-10",{"src":"/avian-meneger-demo/_next/static/chunks/2le866bry6g90.js","async":true,"nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex min-h-svh flex-col items-center justify-center gap-4 p-6 text-center","children":[["$","svg",null,{"viewBox":"0 0 32 32","aria-hidden":true,"className":"shrink-0 size-10","children":["$L1c","$L1d","$L1e"]}],"$L1f","$L20"]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}],"p":false,"v":null},"c":"$Q21"}]]
+0:{"P":null,"c":["","stock","doc",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/avian-meneger-demo/_next/static/chunks/35l2vhz00ow9w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/avian-meneger-demo/_next/static/chunks/2ejy20_nw_1nh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/avian-meneger-demo/_next/static/chunks/0j01scibjn6k6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/avian-meneger-demo/_next/static/chunks/1saguvilkl9ar.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/avian-meneger-demo/_next/static/chunks/376-r9wy6kuxs.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/avian-meneger-demo/_next/static/chunks/3l9p15hw2-o1w.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/avian-meneger-demo/_next/static/chunks/36y6l2_xmg5-4.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/avian-meneger-demo/_next/static/chunks/1_erheze-5f93.js","async":true,"nonce":"$undefined"}],["$","script","script-6",{"src":"/avian-meneger-demo/_next/static/chunks/0mwyfv67q9sd1.js","async":true,"nonce":"$undefined"}],["$","script","script-7",{"src":"/avian-meneger-demo/_next/static/chunks/43gj6vrlcw38b.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"uk","suppressHydrationWarning":true,"className":"UNybwq_variable mUfs1G_variable h-full","children":["$","body",null,{"className":"min-h-full","children":["$","$La",null,{"children":["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"flex min-h-svh flex-col items-center justify-center gap-4 p-6 text-center","children":[["$","svg",null,{"viewBox":"0 0 32 32","aria-hidden":true,"className":"shrink-0 size-10","children":[["$","rect",null,{"width":"32","height":"32","rx":"8","className":"fill-foreground"}],["$","path",null,{"d":"M16 6.5c4.6 0 8 6.1 8 11.1 0 4.6-3.6 7.9-8 7.9s-8-3.3-8-7.9c0-5 3.4-11.1 8-11.1Z","className":"fill-background"}],["$","path",null,{"d":"M10.6 19.4c2.7-1.9 6.1-1.9 10.8 0","className":"stroke-brand","strokeWidth":"2","strokeLinecap":"round","fill":"none"}]]}],["$","div",null,{"children":[["$","p",null,{"className":"text-sm text-muted-foreground","children":"Помилка 404"}],["$","h1",null,{"className":"mt-1 text-xl font-semibold tracking-tight","children":"Сторінку не знайдено"}]]}],["$","$Le",null,{"href":"/","className":"text-sm font-medium underline-offset-4 hover:underline","children":"Повернутися на головну панель"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":"$L2a"}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":"$L2e"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$2f",[["$","link","0",{"rel":"stylesheet","href":"/avian-meneger-demo/_next/static/chunks/35l2vhz00ow9w.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/avian-meneger-demo/_next/static/chunks/2ejy20_nw_1nh.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"McrZxBp7OIZYnDSN3oDr-"}
+30:"/avian-meneger-demo/_next/static/chunks/2kp7u430alrhk.js"
+31:"/avian-meneger-demo/_next/static/chunks/3gmtzvor-qily.js"
+32:I[955944,["$2","$3","$4","$5","$6","$7","$8","$9","$10","$11","$12","$13","$14","$15","$16","$17","$18","$19","$1a","$30","$31"],"StockDocView"]
+33:I[897367,["$2","$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+1c:["$","rect",null,{"width":"32","height":"32","rx":"8","className":"fill-foreground"}]
+1d:["$","path",null,{"d":"M16 6.5c4.6 0 8 6.1 8 11.1 0 4.6-3.6 7.9-8 7.9s-8-3.3-8-7.9c0-5 3.4-11.1 8-11.1Z","className":"fill-background"}]
+1e:["$","path",null,{"d":"M10.6 19.4c2.7-1.9 6.1-1.9 10.8 0","className":"stroke-brand","strokeWidth":"2","strokeLinecap":"round","fill":"none"}]
+1f:["$","div",null,{"children":[["$","p",null,{"className":"text-sm text-muted-foreground","children":"Помилка 404"}],["$","h1",null,{"className":"mt-1 text-xl font-semibold tracking-tight","children":"Сторінку не знайдено"}]]}]
+20:["$","$Le",null,{"href":"/","className":"text-sm font-medium underline-offset-4 hover:underline","children":"Повернутися на головну панель"}]
+22:["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+25:["$","$1","c",{"children":[null,["$","$Lb",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+27:["$","$1","c",{"children":[["$","$2d",null,{"children":["$","$L32",null,{}]}],[["$","script","script-0",{"src":"/avian-meneger-demo/_next/static/chunks/2kp7u430alrhk.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/avian-meneger-demo/_next/static/chunks/3gmtzvor-qily.js","async":true,"nonce":"$undefined"}]],["$","$L33",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]]}]
+23:C
+2a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f7f7f6","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0e0f10","media":"(prefers-color-scheme: dark)"}]]
+35:I[27201,["$2","$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+2e:[["$","title","0",{"children":"Складський документ · EggFlow ERP"}],["$","meta","1",{"name":"description","content":"ERP + CRM + WMS + TMS + BI для виробництва, сортування, зберігання та продажу курячих яєць."}],["$","meta","2",{"name":"application-name","content":"EggFlow ERP"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"icon","href":"/avian-meneger-demo/icon.svg?icon.3gdkpaj4ybskc.svg","sizes":"any","type":"image/svg+xml"}],["$","$L35","5",{}]]
+34:null

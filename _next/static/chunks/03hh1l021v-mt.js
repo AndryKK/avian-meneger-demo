@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,112316,a=>{a.q("/avian-meneger-demo/_next/static/media/maplibre-gl.0zxti23e4xzsj.css")}]);

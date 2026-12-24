@@ -1,0 +1,13 @@
+{
+  "name": "EggFlow Агент",
+  "short_name": "Агент",
+  "description": "Робоче місце торгового агента EggFlow: маршрут, візити, заявки, оплати, офлайн-режим",
+  "start_url": "agent/",
+  "scope": "agent/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f7f6",
+  "theme_color": "#17171a",
+  "lang": "uk",
+  "icons": [{ "src": "agent-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
